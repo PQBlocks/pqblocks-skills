@@ -66,6 +66,6 @@ python3 scripts/gen_skills.py      # reads data/catalog.json
 
 `data/catalog.json` is synced every six hours from the [published catalog](https://pqblocks.github.io/catalog.json), which is built from the package repositories with every quickstart executed (`.github/workflows/sync-catalog.yml`). The generator uses only verified packages, so new packages join the skill without hand edits.
 
-## Part of PQBlocks, a QubitRock project
+## Part of PQBlocks
 
 [PQBlocks](https://pqblocks.github.io) builds verified building blocks for the post-quantum era. Licensed under Apache-2.0.
