@@ -7,7 +7,7 @@ description: Post-quantum engineering with the PQBlocks packages. Use when addin
 
 # PQBlocks: post-quantum engineering
 
-PQBlocks is an open-source organisation that builds verified post-quantum (PQ) components: cryptography, migration and readiness tooling, protocol interoperability, conformance testing and quantum-inspired optimisation. 36 packages, Apache-2.0, docs at https://pqblocks.github.io.
+PQBlocks is an open-source organisation that builds verified post-quantum (PQ) components: cryptography, migration and readiness tooling, protocol interoperability, conformance testing and quantum-inspired optimisation. 41 packages, Apache-2.0, docs at https://pqblocks.github.io.
 
 ## Rules
 
@@ -74,11 +74,14 @@ Each file holds the package summary, install line, import, command-line entry po
 - [`pqblocks-jose`](reference/jose.md): Post-quantum hybrid JOSE library supporting ML-KEM and ML-DSA JWE and JWS tokens.
 - [`pqblocks-primitives`](reference/primitives.md): Integrated post-quantum cryptographic primitives (ML-KEM, ML-DSA, SLH-DSA, and hybrid schemes).
 - [`pqblocks-qse-sdk`](reference/qse-sdk.md): Post-quantum cryptography SDK for ML-KEM, ML-DSA, and SLH-DSA (FIPS 203/204/205)
+- [`pqblocks-sigstore-ml-dsa`](reference/sigstore-ml-dsa.md): FIPS 204 ML-DSA verification and DSSE/Rekor protocol glue for Sigstore
 - [`pqblocks-agility`](reference/agility.md): Cryptographic Agility Readiness Scoring (CARS) and CI/CD regression firewall for CycloneDX 1.6 CBOM inventories.
+- [`pqblocks-binary-cbom`](reference/binary-cbom.md): Binary Deadline Cryptographic Bill of Materials (CBOM) SDK
 - [`pqblocks-cbom`](reference/cbom.md): CycloneDX 1.5 CBOM metadata enrichment engine injecting quantum-safe classifications and CNSA 2.0 compliance properties.
 - [`pqblocks-cnsa-evidence`](reference/cnsa-evidence.md): CNSA 2.0 evidence pack generator for quantum-safe compliance, CBOM generation, and migration scheduling.
 - [`pqblocks-cnsa2-cbom-auditor`](reference/cnsa2-cbom-auditor.md): CycloneDX 1.6 Cryptographic Bill of Materials (CBOM) generator, validator, and comparator for NSA CNSA 2.0 and NIST PQC migration standards.
 - [`pqblocks-cnsa2-pki-auditor`](reference/cnsa2-pki-auditor.md): X.509 certificate estate compliance auditor enforcing NSA CNSA 2.0 and NIST FIPS 203/204/205 post-quantum standards with SARIF and CycloneDX 1.6 CBOM output.
+- [`pqblocks-crypto-deprecation`](reference/crypto-deprecation.md): Queryable cryptographic algorithm deprecation calendar for NIST SP 800-131A, NIST IR 8547, FIPS 203, and BSI TR-02102-1.
 - [`pqblocks-jwe-audit`](reference/jwe-audit.md): High-throughput JSON Web Encryption (JWE) cryptographic policy auditor enforcing CNSA 2.0 and NIST FIPS 203 PQC standards.
 - [`pqblocks-lint`](reference/lint.md): Static analysis for Python source that finds classical and post-quantum cryptographic primitives with a source-to-sink taint pass and reports them as a CycloneDX 1.6 CBOM or a SARIF 2.1.0 log.
 - [`pqblocks-policy`](reference/policy.md): Policy-as-code engine for post-quantum cryptography compliance and CBOM verification.
@@ -90,7 +93,9 @@ Each file holds the package summary, install line, import, command-line entry po
 - [`pqblocks-tls-interop`](reference/tls-interop.md): TLS 1.3 hybrid key exchange (X25519MLKEM768 / RFC 10024) endpoint probe, downgrade detector, and key material validator.
 - [`pqblocks-wire`](reference/wire.md): Length-prefixed container format (PQCWF1) for ML-KEM ciphertexts and ML-DSA / SLH-DSA signatures, with thin wrappers over liboqs-python and pyca/cryptography; it implements no primitive itself.
 - [`pqblocks-acvp`](reference/acvp.md): Cross-implementation NIST ACVP conformance harness for FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA).
+- [`pqblocks-aq-cbom-ccf`](reference/aq-cbom-ccf.md): Validates Cryptographic Bills of Materials (CBOMs) against the Applied Quantum CBOM Profile and CCF Conformance Statement
 - [`pqblocks-browser-pqc-verifier`](reference/browser-pqc-verifier.md): Post-quantum certificate and chain verifier for browsers and Node.js using ML-DSA/SLH-DSA from @noble/post-quantum.
+- [`pqblocks-cbom-ccf`](reference/cbom-ccf.md): CycloneDX CBOM CCF conformance validator
 - [`pqblocks-fips-check`](reference/fips-check.md): FIPS 203/204 boundary validator and hybrid key exchange (X25519 + ML-KEM-768) with ML-DSA-65 signatures and CBOM reporting.
 - [`pqblocks-pqc-acvp-runner`](reference/pqc-acvp-runner.md): NIST FIPS 203 and 204 ACVP Known Answer Test runner and Wycheproof harness in Node.js.
 - [`pqblocks-anneal-sa`](reference/anneal-sa.md): Simulated Annealing heuristic solver for Ising and QUBO optimization problems. Quantum-inspired classical optimization, not cryptography.
