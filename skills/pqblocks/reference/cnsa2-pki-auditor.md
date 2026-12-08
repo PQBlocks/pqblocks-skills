@@ -7,7 +7,7 @@ X.509 certificate estate compliance auditor enforcing NSA CNSA 2.0 and NIST FIPS
 High-assurance X.509 certificate estate compliance auditor enforcing NSA CNSA 2.0 and NIST FIPS 203/204/205 post-quantum standards with SARIF and CycloneDX 1.6 CBOM export.
 
 - **Area:** Migration & readiness
-- **Install:** `npm install git+https://github.com/PQBlocks/cnsa2-pki-auditor`
+- **Install:** `npm install @pqblocks/cnsa2-pki-auditor`
 - **Import:** `import { ... } from '@pqblocks/cnsa2-pki-auditor'`
 - **Command line:** `cnsa2-pki-audit`
 - **Native dependency:** none

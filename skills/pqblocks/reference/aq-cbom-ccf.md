@@ -9,7 +9,7 @@ Validates CycloneDX 1.6 Cryptographic Bills of Materials (CBOMs) against the **A
 **Disclaimer**: This package performs schema and conformance metadata validation only. It is not FIPS 140-3 certified and performs no cryptographic operations.
 
 - **Area:** Conformance
-- **Install:** `npm install git+https://github.com/PQBlocks/aq-cbom-ccf`
+- **Install:** `npm install @pqblocks/aq-cbom-ccf`
 - **Import:** `import { ... } from '@pqblocks/aq-cbom-ccf'`
 - **Command line:** `aq-cbom-ccf`
 - **Native dependency:** none

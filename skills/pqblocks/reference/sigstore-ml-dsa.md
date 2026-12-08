@@ -8,7 +8,7 @@ FIPS 204 ML-DSA (`ML-DSA-44`, `ML-DSA-65`, `ML-DSA-87`) signing, verification, R
 `pqblocks-sigstore-ml-dsa` delegates all FIPS 204 ML-DSA cryptographic primitives to [`cryptography`](https://cryptography.io/) (`cryptography>=50.0.1`) rather than re-implementing lattice arithmetic in Python. This package is conformance-verified against NIST ACVP and Project Wycheproof test vectors; it is not FIPS 140-3 certified.
 
 - **Area:** PQ cryptography
-- **Install:** `pip install git+https://github.com/PQBlocks/sigstore-ml-dsa`
+- **Install:** `pip install pqblocks-sigstore-ml-dsa`
 - **Import:** `import pqblocks_sigstore_ml_dsa`
 - **Command line:** `pqblocks-sigstore-ml-dsa`
 - **Native dependency:** none

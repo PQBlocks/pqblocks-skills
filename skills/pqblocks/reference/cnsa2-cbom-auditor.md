@@ -7,7 +7,7 @@ CycloneDX 1.6 Cryptographic Bill of Materials (CBOM) generator, validator, and c
 CycloneDX 1.6 Cryptographic Bill of Materials (CBOM) generator, validator, and delta comparator enforcing NSA CNSA 2.0 and NIST Post-Quantum Cryptography transition timelines.
 
 - **Area:** Migration & readiness
-- **Install:** `npm install git+https://github.com/PQBlocks/cnsa2-cbom-auditor`
+- **Install:** `npm install @pqblocks/cnsa2-cbom-auditor`
 - **Import:** `import { ... } from '@pqblocks/cnsa2-cbom-auditor'`
 - **Command line:** `cnsa2-cbom`, `cnsa2-cbom-audit`, `compare`, `pqblocks-cnsa-evidence`, `verify`
 - **Native dependency:** none

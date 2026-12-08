@@ -8,7 +8,7 @@ Binary Deadline Cryptographic Bill of Materials (CBOM) SDK
 **Scope Notice:** `pqblocks-binary-cbom` is a static binary inventory and compliance-mapping tool. It does **not** implement cryptographic primitives and is **not** FIPS 140-3 or CMVP validated.
 
 - **Area:** Migration & readiness
-- **Install:** `pip install git+https://github.com/PQBlocks/binary-deadline-cbom`
+- **Install:** `pip install pqblocks-binary-cbom`
 - **Import:** `import pqblocks_binary_cbom`
 - **Command line:** `pqblocks-binary-cbom`
 - **Native dependency:** none

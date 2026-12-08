@@ -9,7 +9,7 @@ Part of the **PQBlocks** post-quantum readiness suite. Maintained by **Govind Du
 **Scope Note**: This library performs static standards lookups only—it performs no cryptographic operations (no key generation, signing, encapsulation, or TLS parsing) and is not a FIPS 140-3 / CMVP validated cryptographic module.
 
 - **Area:** Migration & readiness
-- **Install:** `pip install git+https://github.com/PQBlocks/crypto-deprecation`
+- **Install:** `pip install pqblocks-crypto-deprecation`
 - **Import:** `import pqblocks_crypto_deprecation`
 - **Command line:** `pqblocks-deprecation`
 - **Native dependency:** none

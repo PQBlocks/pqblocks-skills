@@ -8,7 +8,7 @@ CycloneDX Cryptographic Bill of Materials (CBOM) conformance validator for the *
 **Scope Notice:** This package inspects CycloneDX JSON metadata and emits conformance reports. It does not implement cryptographic primitives (such as FIPS 203/204/205), does not perform certificate chain validation, and is not FIPS 140-3 or CMVP certified.
 
 - **Area:** Conformance
-- **Install:** `pip install git+https://github.com/PQBlocks/cbom-ccf`
+- **Install:** `pip install pqblocks-cbom-ccf`
 - **Import:** `import pqblocks_cbom_ccf`
 - **Command line:** `pqblocks-cbom-ccf`
 - **Native dependency:** none
