@@ -8,7 +8,7 @@ Post-quantum hybrid TLS 1.3 handshake fuzzer and verification harness combining 
 Part of the **PQBlocks** post-quantum cryptography suite. Maintained by **Govind Dubey** and The PQBlocks Authors under the Apache-2.0 license.
 
 - **Area:** Interoperability
-- **Install:** `pip install git+https://github.com/PQBlocks/tls-hybrid-fuzzer`
+- **Install:** `pip install pqblocks-tls`
 - **Import:** `import pqblocks_tls`
 - **Command line:** `pqblocks-tlsfuzz`
 - **Native dependency:** none

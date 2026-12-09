@@ -8,7 +8,7 @@ High-assurance composite X.509 hybrid certificate validator enforcing **NSA CNSA
 Part of the **PQBlocks** post-quantum suite. Maintained by **Govind Dubey** and The PQBlocks Authors under the Apache-2.0 license.
 
 - **Area:** PQ cryptography
-- **Install:** `pip install git+https://github.com/PQBlocks/hybrid-cert-validator`
+- **Install:** `pip install pqblocks-hybrid-cert-validator`
 - **Import:** `import pqblocks.hybrid_cert_validator`
 - **Command line:** `pqblocks-hybrid-cert-validate`
 - **Native dependency:** none
