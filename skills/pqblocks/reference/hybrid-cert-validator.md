@@ -11,7 +11,7 @@ Part of the **PQBlocks** post-quantum suite. Maintained by **Govind Dubey** and 
 - **Install:** `pip install pqblocks-hybrid-cert-validator`
 - **Import:** `import pqblocks.hybrid_cert_validator`
 - **Command line:** `pqblocks-hybrid-cert-validate`
-- **Native dependency:** none
+- **Native dependency:** liboqs (Open Quantum Safe)
 - **Status:** 0.1.0 Stable, Python >=3.10
 - **Docs:** https://pqblocks.github.io/packages/hybrid-cert-validator/ · repository https://github.com/PQBlocks/hybrid-cert-validator
 
