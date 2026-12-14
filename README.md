@@ -8,6 +8,8 @@ Generated from the PQBlocks package catalog, in which every quickstart was execu
 git clone https://github.com/PQBlocks/pqblocks-skills && cp -r pqblocks-skills/skills/pqblocks ~/.claude/skills/
 ```
 
+Or with the skills CLI: `npx skills add PQBlocks/pqblocks-skills`
+
 ![Skills](https://img.shields.io/badge/Claude-skill-0e7490?style=flat-square)
 ![Cursor](https://img.shields.io/badge/Cursor-rule-334155?style=flat-square)
 ![AGENTS.md](https://img.shields.io/badge/AGENTS.md-template-334155?style=flat-square)

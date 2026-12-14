@@ -1,0 +1,10 @@
+{
+  "name": "pqblocks",
+  "version": "0.1.0",
+  "description": "Post-quantum engineering guidance for coding agents: task-to-package table and executed quickstarts for the PQBlocks packages (ML-KEM, ML-DSA, SLH-DSA, CBOM, CNSA 2.0, TLS and JWT migration, QUBO solvers).",
+  "author": { "name": "PQBlocks", "url": "https://github.com/PQBlocks" },
+  "homepage": "https://pqblocks.github.io/",
+  "repository": "https://github.com/PQBlocks/pqblocks-skills",
+  "license": "Apache-2.0",
+  "keywords": ["post-quantum", "pqc", "ml-kem", "ml-dsa", "slh-dsa", "cbom", "cnsa-2.0", "cryptography", "migration"]
+}
