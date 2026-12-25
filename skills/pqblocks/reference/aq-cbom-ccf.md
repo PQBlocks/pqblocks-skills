@@ -13,7 +13,7 @@ Validates CycloneDX 1.6 Cryptographic Bills of Materials (CBOMs) against the **A
 - **Import:** `import { ... } from '@pqblocks/aq-cbom-ccf'`
 - **Command line:** `aq-cbom-ccf`
 - **Native dependency:** none
-- **Status:** 0.1.0 Stable, Node.js / Browser
+- **Status:** 0.1.0 Quickstart passed, Node.js / Browser
 - **Docs:** https://pqblocks.github.io/packages/aq-cbom-ccf/ · repository https://github.com/PQBlocks/aq-cbom-ccf
 
 ## Quickstart (executed against the package)

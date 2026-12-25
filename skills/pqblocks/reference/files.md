@@ -13,7 +13,7 @@ Implements NIST FIPS 203 (ML-KEM-768, via liboqs), RFC 7748 (X25519), RFC 8439 (
 - **Import:** `import pqblocks_files`
 - **Command line:** `pqblocks-files`
 - **Native dependency:** liboqs (Open Quantum Safe)
-- **Status:** 0.1.0 Stable, Python >=3.11
+- **Status:** 0.1.0 Quickstart passed, Python >=3.11
 - **Docs:** https://pqblocks.github.io/packages/files/ · repository https://github.com/PQBlocks/hybrid-file-encryption
 
 ## Quickstart (executed against the package)

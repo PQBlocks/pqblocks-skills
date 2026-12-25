@@ -12,7 +12,7 @@ Post-quantum OpenPGP SDK implementing **RFC 9980** composite KEM (`ID 35`: X2551
 - **Import:** `import pqblocks_openpgp`
 - **Command line:** `pqblocks-openpgp`
 - **Native dependency:** liboqs (Open Quantum Safe)
-- **Status:** 0.1.0 Stable, Python >=3.10
+- **Status:** 0.1.0 Quickstart passed, Python >=3.10
 - **Docs:** https://pqblocks.github.io/packages/openpgp/ · repository https://github.com/PQBlocks/openpgp
 
 ## Quickstart (executed against the package)

@@ -11,7 +11,7 @@ CycloneDX 1.6 Cryptographic Bill of Materials (CBOM) generator, validator, and d
 - **Import:** `import { ... } from '@pqblocks/cnsa2-cbom-auditor'`
 - **Command line:** `cnsa2-cbom`, `cnsa2-cbom-audit`, `compare`, `pqblocks-cnsa-evidence`, `verify`
 - **Native dependency:** none
-- **Status:** 0.1.0 Stable, Node.js / Browser
+- **Status:** 0.1.0 Quickstart passed, Node.js / Browser
 - **Docs:** https://pqblocks.github.io/packages/cnsa2-cbom-auditor/ · repository https://github.com/PQBlocks/cnsa2-cbom-auditor
 
 ## Quickstart (executed against the package)

@@ -11,7 +11,7 @@ Integrated post-quantum cryptographic primitives (ML-KEM, ML-DSA, SLH-DSA, and h
 - **Import:** `import pqblocks_primitives`
 - **Command line:** library only
 - **Native dependency:** liboqs (Open Quantum Safe)
-- **Status:** 0.1.0 Stable, Python >=3.11
+- **Status:** 0.1.0 Quickstart passed, Python >=3.11
 - **Docs:** https://pqblocks.github.io/packages/primitives/ · repository https://github.com/PQBlocks/fips-pqc-primitives
 
 ## Quickstart (executed against the package)

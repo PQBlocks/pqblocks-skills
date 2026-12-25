@@ -13,7 +13,7 @@ Part of the **PQBlocks** post-quantum readiness suite. Maintained by **Govind Du
 - **Import:** `import pqblocks_crypto_deprecation`
 - **Command line:** `pqblocks-deprecation`
 - **Native dependency:** none
-- **Status:** 0.1.0 Stable, Python >=3.10
+- **Status:** 0.1.0 Quickstart passed, Python >=3.10
 - **Docs:** https://pqblocks.github.io/packages/crypto-deprecation/ · repository https://github.com/PQBlocks/crypto-deprecation
 
 ## Quickstart (executed against the package)

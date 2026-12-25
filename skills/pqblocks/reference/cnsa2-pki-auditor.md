@@ -11,7 +11,7 @@ High-assurance X.509 certificate estate compliance auditor enforcing NSA CNSA 2.
 - **Import:** `import { ... } from '@pqblocks/cnsa2-pki-auditor'`
 - **Command line:** `cnsa2-pki-audit`
 - **Native dependency:** none
-- **Status:** 0.1.0 Stable, Node.js / Browser
+- **Status:** 0.1.0 Quickstart passed, Node.js / Browser
 - **Docs:** https://pqblocks.github.io/packages/cnsa2-pki-auditor/ · repository https://github.com/PQBlocks/cnsa2-pki-auditor
 
 ## Quickstart (executed against the package)

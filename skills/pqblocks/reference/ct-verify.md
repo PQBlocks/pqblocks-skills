@@ -12,7 +12,7 @@ Post-quantum Certificate Transparency (CT) Signed Certificate Timestamp (SCT) ve
 - **Import:** `import pqblocks_ct_verify`
 - **Command line:** `pqblocks-ct-verify`, `verify-sct`
 - **Native dependency:** none
-- **Status:** 0.1.0 Stable, Python >=3.10
+- **Status:** 0.1.0 Quickstart passed, Python >=3.10
 - **Docs:** https://pqblocks.github.io/packages/ct-verify/ · repository https://github.com/PQBlocks/ct-verify
 
 ## Quickstart (executed against the package)

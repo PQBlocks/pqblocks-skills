@@ -12,7 +12,7 @@ CycloneDX Cryptographic Bill of Materials (CBOM) conformance validator for the *
 - **Import:** `import pqblocks_cbom_ccf`
 - **Command line:** `pqblocks-cbom-ccf`
 - **Native dependency:** none
-- **Status:** 0.1.0 Stable, Python >=3.10
+- **Status:** 0.1.0 Quickstart passed, Python >=3.10
 - **Docs:** https://pqblocks.github.io/packages/cbom-ccf/ · repository https://github.com/PQBlocks/cbom-ccf
 
 ## Quickstart (executed against the package)
