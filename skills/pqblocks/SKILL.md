@@ -7,7 +7,7 @@ description: Post-quantum engineering with the PQBlocks packages. Use when addin
 
 # PQBlocks: post-quantum engineering
 
-PQBlocks is an open-source organisation that builds verified post-quantum (PQ) components: cryptography, migration and readiness tooling, protocol interoperability, conformance testing and quantum-inspired optimisation. 43 packages, Apache-2.0, docs at https://pqblocks.github.io.
+PQBlocks is an open-source organisation that builds verified post-quantum (PQ) components: cryptography, migration and readiness tooling, protocol interoperability, conformance testing and quantum-inspired optimisation. 44 packages, Apache-2.0, docs at https://pqblocks.github.io.
 
 ## Rules
 
@@ -73,6 +73,7 @@ Each file holds the package summary, install line, import, command-line entry po
 - [`pqblocks-fips-dualmode`](reference/fips-dualmode.md): Dual-mode cryptographic abstraction switching between FIPS 140-3 classical crypto (ECDH/AES-GCM) and post-quantum crypto (ML-KEM/ML-DSA).
 - [`pqblocks-hybrid-cert-validator`](reference/hybrid-cert-validator.md): Composite X.509 hybrid certificate validator enforcing NSA CNSA 2.0 policy (RSA-3072 + ML-DSA-65) per draft-ietf-lamps-pq-composite-keys.
 - [`pqblocks-jose`](reference/jose.md): Post-quantum hybrid JOSE library supporting ML-KEM and ML-DSA JWE and JWS tokens.
+- [`pqblocks-post-quantum-verify`](reference/post-quantum-verify.md): Verify ML-DSA signatures and dual-signed DSSE artifacts with pinned public keys.
 - [`pqblocks-primitives`](reference/primitives.md): Integrated post-quantum cryptographic primitives (ML-KEM, ML-DSA, SLH-DSA, and hybrid schemes).
 - [`pqblocks-qse-sdk`](reference/qse-sdk.md): Post-quantum cryptography SDK for ML-KEM, ML-DSA, and SLH-DSA (FIPS 203/204/205)
 - [`pqblocks-sigstore-ml-dsa`](reference/sigstore-ml-dsa.md): FIPS 204 ML-DSA verification and DSSE/Rekor protocol glue for Sigstore
