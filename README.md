@@ -14,7 +14,7 @@ Or with the skills CLI: `npx skills add PQBlocks/pqblocks-skills`
 ![Cursor](https://img.shields.io/badge/Cursor-rule-334155?style=flat-square)
 ![AGENTS.md](https://img.shields.io/badge/AGENTS.md-template-334155?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-Apache--2.0-334155?style=flat-square)
-[![Docs](https://img.shields.io/badge/docs-pqblocks.github.io-0e7490?style=flat-square)](https://pqblocks.github.io/ai/skills/)
+[![Docs](https://img.shields.io/badge/docs-docs.pqblocks.org-0e7490?style=flat-square)](https://docs.pqblocks.org/ai/skills/)
 
 ## Why PQBlocks skills
 
@@ -66,8 +66,8 @@ The files are generated, not hand-written:
 python3 scripts/gen_skills.py      # reads data/catalog.json
 ```
 
-`data/catalog.json` is synced every six hours from the [published catalog](https://pqblocks.github.io/catalog.json), which is built from the package repositories with every quickstart executed (`.github/workflows/sync-catalog.yml`). The generator uses only verified packages, so new packages join the skill without hand edits.
+`data/catalog.json` is synced every six hours from the [published catalog](https://docs.pqblocks.org/catalog.json), which is built from the package repositories with every quickstart executed (`.github/workflows/sync-catalog.yml`). The generator uses only verified packages, so new packages join the skill without hand edits.
 
 ## Part of PQBlocks
 
-[PQBlocks](https://pqblocks.github.io) builds verified building blocks for the post-quantum era. Licensed under Apache-2.0.
+[PQBlocks](https://pqblocks.org) builds verified building blocks for the post-quantum era. Licensed under Apache-2.0.
