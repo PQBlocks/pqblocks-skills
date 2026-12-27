@@ -18,22 +18,20 @@ ES modules with TypeScript declarations. The default entry uses WebCrypto with z
 ## Quickstart (executed against the package)
 
 ```javascript
-import { verifyArtifact } from '@pqblocks/post-quantum-verify';
+import { verifySignature } from '@pqblocks/post-quantum-verify';
 
-export async function acceptRelease(download, signatures, trustedKeys) {
-  // Keep the exact bytes being verified private until acceptance.
-  const payload = new Uint8Array(download);
-  const ok = await verifyArtifact({
-    algorithm: 'ML-DSA-65',
-    publicKey: trustedKeys.mlDsa,
-    ed25519PublicKey: trustedKeys.ed25519,
-    payloadType: 'application/vnd.example.release.v1',
-    payload,
-    signatures
-  });
-  if (!ok) throw new Error('Release verification failed');
-  return payload;
-}
+const algorithm = 'ML-DSA-65';
+const { subtle } = crypto;
+const keys = await subtle.generateKey(algorithm, false, ['sign', 'verify']);
+const publicKey = new Uint8Array(await subtle.exportKey('raw-public', keys.publicKey));
+const message = new TextEncoder().encode('release-1');
+const signature = new Uint8Array(await subtle.sign(algorithm, keys.privateKey, message));
+const check = () => verifySignature({ algorithm, publicKey, signature, message });
+
+if (await check() !== true) throw Error('Unexpected rejection');
+message[0] ^= 1;
+if (await check() !== false) throw Error('Unexpected acceptance');
+console.log('Original accepted. Modified message rejected.');
 ```
 
 ## More examples
@@ -43,4 +41,11 @@ export async function acceptRelease(download, signatures, trustedKeys) {
 ## Evidence
 
 - [README.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/README.md)
+- [AGENTS.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/AGENTS.md)
+- [SECURITY_NOTES.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/SECURITY_NOTES.md)
+- [TESTING.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/TESTING.md)
 - [BENCHMARKS.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/BENCHMARKS.md)
+- [EVIDENCE.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/EVIDENCE.md)
+- [VERIFICATION_REPORT.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/VERIFICATION_REPORT.md)
+- [USE_CASES.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/USE_CASES.md)
+- [CHANGELOG.md](https://github.com/PQBlocks/post-quantum-verify/blob/main/CHANGELOG.md)
