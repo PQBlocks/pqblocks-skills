@@ -15,7 +15,7 @@ It follows CycloneDX 1.6 (`specVersion: "1.6"`), OASIS SARIF 2.1.0, the CNSA 2.0
 - **Command line:** `pqblocks-scan`
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/scan/ · repository https://github.com/PQBlocks/cbom-scanner
+- **Docs:** https://docs.pqblocks.org/packages/scan/ · repository https://github.com/PQBlocks/cbom-scanner
 
 ## Quickstart (executed against the package)
 

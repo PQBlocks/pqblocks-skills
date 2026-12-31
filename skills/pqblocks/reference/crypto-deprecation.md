@@ -14,7 +14,7 @@ Part of the **PQBlocks** post-quantum readiness suite. Maintained by **Govind Du
 - **Command line:** `pqblocks-deprecation`
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.10
-- **Docs:** https://pqblocks.github.io/packages/crypto-deprecation/ · repository https://github.com/PQBlocks/crypto-deprecation
+- **Docs:** https://docs.pqblocks.org/packages/crypto-deprecation/ · repository https://github.com/PQBlocks/crypto-deprecation
 
 ## Quickstart (executed against the package)
 

@@ -13,7 +13,7 @@ FIPS 204 ML-DSA (`ML-DSA-44`, `ML-DSA-65`, `ML-DSA-87`) signing, verification, R
 - **Command line:** `pqblocks-sigstore-ml-dsa`
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/sigstore-ml-dsa/ · repository https://github.com/PQBlocks/sigstore-ml-dsa
+- **Docs:** https://docs.pqblocks.org/packages/sigstore-ml-dsa/ · repository https://github.com/PQBlocks/sigstore-ml-dsa
 
 ## Quickstart (executed against the package)
 

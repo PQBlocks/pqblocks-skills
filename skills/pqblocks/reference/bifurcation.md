@@ -16,7 +16,7 @@ Implements the algorithms of Goto et al., *Science Advances* 2019 and 2021. Quan
 - **Command line:** library only
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/bifurcation/ · repository https://github.com/PQBlocks/simulated-bifurcation
+- **Docs:** https://docs.pqblocks.org/packages/bifurcation/ · repository https://github.com/PQBlocks/simulated-bifurcation
 
 ## Quickstart (executed against the package)
 

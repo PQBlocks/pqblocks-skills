@@ -14,7 +14,7 @@ Implements the 5-dimension CARS model (Costa, IACR ePrint 2026/1467) and OASIS S
 - **Command line:** `pqblocks-agility`
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/agility/ · repository https://github.com/PQBlocks/crypto-agility
+- **Docs:** https://docs.pqblocks.org/packages/agility/ · repository https://github.com/PQBlocks/crypto-agility
 
 ## Quickstart (executed against the package)
 

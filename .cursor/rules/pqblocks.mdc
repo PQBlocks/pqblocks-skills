@@ -6,10 +6,10 @@ alwaysApply: false
 
 # PQBlocks
 
-1. **Use the documented API only.** Before writing code with a PQBlocks package, read its page under https://pqblocks.github.io/packages/ (or call the `get_snippet` tool of the `pqblocks-mcp` server). Every quickstart there was executed
+1. **Use the documented API only.** Before writing code with a PQBlocks package, read its page under https://docs.pqblocks.org/packages/ (or call the `get_snippet` tool of the `pqblocks-mcp` server). Each catalog quickstart was executed
    against the package. Never guess function names.
-2. **Never hand-roll post-quantum cryptography.** Use the packages; they wrap maintained implementations
-   (liboqs, pyca/cryptography).
+   For Rust, follow the linked crate guide and check its versioned API before using it.
+2. **Use maintained cryptographic implementations.** Match the provider and protocol to the deployment.
 3. **Hybrid by default during the transition:** ML-KEM-768 + X25519 for key establishment, ML-DSA-65 +
    Ed25519 for signatures. Downgrade to classical-only must be explicit.
 4. **Randomness from the OS only.** Never pass a `seed` argument when generating production keys; seeds
@@ -26,25 +26,28 @@ alwaysApply: false
 
 | Task | Package | Install | Import |
 |---|---|---|---|
-| ML-KEM / ML-DSA / SLH-DSA primitives (keygen, encapsulate, sign) | [`pqblocks-primitives`](https://pqblocks.github.io/packages/primitives/) | `pip install pqblocks-primitives` | `pqblocks_primitives` |
-| Hybrid ML-KEM-768 + X25519 key establishment, native speed | [`pqblocks-core`](https://pqblocks.github.io/packages/core/) | `pip install pqblocks-core` | `pqblocks_core` |
-| Sign or verify JWTs / JWS with ML-DSA; encrypt JWE with ML-KEM | [`pqblocks-jose`](https://pqblocks.github.io/packages/jose/) | `pip install pqblocks-jose` | `pqblocks_jose` |
-| Encrypt files or byte strings to a post-quantum public key | [`pqblocks-files`](https://pqblocks.github.io/packages/files/) | `pip install pqblocks-files` | `pqblocks_files` |
-| Find RSA / ECC / weak hashes in code or a TLS endpoint; CBOM + SARIF | [`pqblocks-scan`](https://pqblocks.github.io/packages/scan/) | `pip install pqblocks-scan` | `pqblocks_scan` |
-| Python crypto data-flow linting; CBOM + SARIF | [`pqblocks-lint`](https://pqblocks.github.io/packages/lint/) | `pip install pqblocks-lint` | `pqblocks_lint` |
-| Enrich a CycloneDX CBOM with quantum-safety and CNSA 2.0 tags | [`pqblocks-cbom`](https://pqblocks.github.io/packages/cbom/) | `pip install pqblocks-cbom` | `pqblocks_cbom` |
-| Crypto-agility readiness score and CI regression gate | [`pqblocks-agility`](https://pqblocks.github.io/packages/agility/) | `pip install pqblocks-agility` | `pqblocks_agility` |
-| Policy-as-code: fail CI on forbidden algorithms | [`pqblocks-policy`](https://pqblocks.github.io/packages/policy/) | `pip install pqblocks-policy` | `pqblocks_policy` |
-| Audit which JWE / JOSE algorithms a gateway accepts | [`pqblocks-jwe-audit`](https://pqblocks.github.io/packages/jwe-audit/) | `pip install pqblocks-jwe-audit` | `pqblocks_jwe_audit` |
-| CNSA 2.0 compliance evidence pack | [`pqblocks-cnsa-evidence`](https://pqblocks.github.io/packages/cnsa-evidence/) | `pip install pqblocks-cnsa-evidence` | `pqblocks_cnsa_evidence` |
-| Probe a TLS 1.3 endpoint for X25519MLKEM768; hybrid key-schedule checks | [`pqblocks-tls-interop`](https://pqblocks.github.io/packages/tls-interop/) | `pip install pqblocks-tls-interop` | `pqblocks_tls_interop` |
-| Binary container for ML-KEM ciphertexts and ML-DSA / SLH-DSA signatures | [`pqblocks-wire`](https://pqblocks.github.io/packages/wire/) | `pip install pqblocks-wire` | `pqblocks_wire` |
-| Five-part hybrid JWE wire layout (serialise / parse only, no encryption) | [`pqblocks-jwe`](https://pqblocks.github.io/packages/jwe/) | `pip install pqblocks-jwe` | `pqblocks_jwe` |
-| ML-KEM certificate signing request with proof of possession | [`pqblocks-csr-pop`](https://pqblocks.github.io/packages/csr-pop/) | `pip install pqblocks-csr-pop` | `pqblocks_csr_pop` |
-| Run NIST ACVP vectors against ML-KEM / ML-DSA implementations | [`pqblocks-acvp`](https://pqblocks.github.io/packages/acvp/) | `pip install pqblocks-acvp` | `pqblocks_acvp` |
-| Reject malformed or wrong-length FIPS 203/204 inputs at a boundary | [`pqblocks-fips-check`](https://pqblocks.github.io/packages/fips-check/) | `pip install pqblocks-fips-check` | `pqblocks_fips_check` |
-| Verify post-quantum X.509 certificate chains in browser or Node.js | [`pqblocks-browser-pqc-verifier`](https://pqblocks.github.io/packages/browser-pqc-verifier/) | `npm install @pqblocks/browser-pqc-verifier` | `@pqblocks/browser-pqc-verifier` |
-| Build or convert QUBO / Ising models | [`pqblocks-qubo`](https://pqblocks.github.io/packages/qubo/) | `pip install pqblocks-qubo` | `pqblocks_qubo` |
-| Solve QUBO / Ising / Max-Cut (Simulated Bifurcation) | [`pqblocks-bifurcation`](https://pqblocks.github.io/packages/bifurcation/) | `pip install pqblocks-bifurcation` | `pqblocks_bifurcation` |
-| Simulated annealing / quantum annealing / population annealing / QIEA solvers | [`pqblocks-anneal-sa`](https://pqblocks.github.io/packages/anneal-sa/), [`pqblocks-anneal-sqa`](https://pqblocks.github.io/packages/anneal-sqa/), [`pqblocks-population-anneal`](https://pqblocks.github.io/packages/population-anneal/), [`pqblocks-qiea`](https://pqblocks.github.io/packages/qiea/) | `pip install pqblocks-anneal-sa` | `pqblocks_anneal_sa` |
-| Benchmark QUBO / Ising solvers (time-to-solution) | [`pqblocks-qubo-bench`](https://pqblocks.github.io/packages/qubo-bench/) | `pip install pqblocks-qubo-bench` | `pqblocks_qubo_bench` |
+| ML-KEM / ML-DSA / SLH-DSA primitives (keygen, encapsulate, sign) | [`pqblocks-primitives`](https://docs.pqblocks.org/packages/primitives/) | `pip install pqblocks-primitives` | `pqblocks_primitives` |
+| Hybrid ML-KEM-768 + X25519 key establishment, native speed | [`pqblocks-core`](https://docs.pqblocks.org/packages/core/) | `pip install pqblocks-core` | `pqblocks_core` |
+| Sign or verify JWTs / JWS with ML-DSA; encrypt JWE with ML-KEM | [`pqblocks-jose`](https://docs.pqblocks.org/packages/jose/) | `pip install pqblocks-jose` | `pqblocks_jose` |
+| Encrypt files or byte strings to a post-quantum public key | [`pqblocks-files`](https://docs.pqblocks.org/packages/files/) | `pip install pqblocks-files` | `pqblocks_files` |
+| Find RSA / ECC / weak hashes in code or a TLS endpoint; CBOM + SARIF | [`pqblocks-scan`](https://docs.pqblocks.org/packages/scan/) | `pip install pqblocks-scan` | `pqblocks_scan` |
+| Python crypto data-flow linting; CBOM + SARIF | [`pqblocks-lint`](https://docs.pqblocks.org/packages/lint/) | `pip install pqblocks-lint` | `pqblocks_lint` |
+| Enrich a CycloneDX CBOM with quantum-safety and CNSA 2.0 tags | [`pqblocks-cbom`](https://docs.pqblocks.org/packages/cbom/) | `pip install pqblocks-cbom` | `pqblocks_cbom` |
+| Crypto-agility readiness score and CI regression gate | [`pqblocks-agility`](https://docs.pqblocks.org/packages/agility/) | `pip install pqblocks-agility` | `pqblocks_agility` |
+| Policy-as-code: fail CI on forbidden algorithms | [`pqblocks-policy`](https://docs.pqblocks.org/packages/policy/) | `pip install pqblocks-policy` | `pqblocks_policy` |
+| Audit which JWE / JOSE algorithms a gateway accepts | [`pqblocks-jwe-audit`](https://docs.pqblocks.org/packages/jwe-audit/) | `pip install pqblocks-jwe-audit` | `pqblocks_jwe_audit` |
+| CNSA 2.0 compliance evidence pack | [`pqblocks-cnsa-evidence`](https://docs.pqblocks.org/packages/cnsa-evidence/) | `pip install pqblocks-cnsa-evidence` | `pqblocks_cnsa_evidence` |
+| Probe a TLS 1.3 endpoint for X25519MLKEM768; hybrid key-schedule checks | [`pqblocks-tls-interop`](https://docs.pqblocks.org/packages/tls-interop/) | `pip install pqblocks-tls-interop` | `pqblocks_tls_interop` |
+| Binary container for ML-KEM ciphertexts and ML-DSA / SLH-DSA signatures | [`pqblocks-wire`](https://docs.pqblocks.org/packages/wire/) | `pip install pqblocks-wire` | `pqblocks_wire` |
+| Five-part hybrid JWE wire layout (serialise / parse only, no encryption) | [`pqblocks-jwe`](https://docs.pqblocks.org/packages/jwe/) | `pip install pqblocks-jwe` | `pqblocks_jwe` |
+| ML-KEM certificate signing request with proof of possession | [`pqblocks-csr-pop`](https://docs.pqblocks.org/packages/csr-pop/) | `pip install pqblocks-csr-pop` | `pqblocks_csr_pop` |
+| Run NIST ACVP vectors against ML-KEM / ML-DSA implementations | [`pqblocks-acvp`](https://docs.pqblocks.org/packages/acvp/) | `pip install pqblocks-acvp` | `pqblocks_acvp` |
+| Reject malformed or wrong-length FIPS 203/204 inputs at a boundary | [`pqblocks-fips-check`](https://docs.pqblocks.org/packages/fips-check/) | `pip install pqblocks-fips-check` | `pqblocks_fips_check` |
+| Verify post-quantum X.509 certificate chains in browser or Node.js | [`@pqblocks/browser-pqc-verifier`](https://docs.pqblocks.org/packages/browser-pqc-verifier/) | `npm install @pqblocks/browser-pqc-verifier` | `@pqblocks/browser-pqc-verifier` |
+| Build or convert QUBO / Ising models | [`pqblocks-qubo`](https://docs.pqblocks.org/packages/qubo/) | `pip install pqblocks-qubo` | `pqblocks_qubo` |
+| Solve QUBO / Ising / Max-Cut (Simulated Bifurcation) | [`pqblocks-bifurcation`](https://docs.pqblocks.org/packages/bifurcation/) | `pip install pqblocks-bifurcation` | `pqblocks_bifurcation` |
+| Simulated annealing / quantum annealing / population annealing / QIEA solvers | [`pqblocks-anneal-sa`](https://docs.pqblocks.org/packages/anneal-sa/), [`pqblocks-anneal-sqa`](https://docs.pqblocks.org/packages/anneal-sqa/), [`pqblocks-population-anneal`](https://docs.pqblocks.org/packages/population-anneal/), [`pqblocks-qiea`](https://docs.pqblocks.org/packages/qiea/) | `pip install pqblocks-anneal-sa` | `pqblocks_anneal_sa` |
+| Benchmark QUBO / Ising solvers (time-to-solution) | [`pqblocks-qubo-bench`](https://docs.pqblocks.org/packages/qubo-bench/) | `pip install pqblocks-qubo-bench` | `pqblocks_qubo_bench` |
+| Rust: Verify pure ML-DSA or require both Ed25519 and ML-DSA on a release manifest. | [`pqblocks-verify`](https://docs.pqblocks.org/packages/rust/verify/) | `cargo add pqblocks-verify@0.1.0` | `pqblocks_verify` |
+| Rust: Identify the algorithm and intended role of a public key in a certificate. | [`pqblocks-spki`](https://docs.pqblocks.org/packages/rust/spki/) | `cargo add pqblocks-spki@0.1.0` | `pqblocks_spki` |
+| Rust: Record which key exchange a Rust TLS connection actually negotiated. | [`pqblocks-tls-evidence`](https://docs.pqblocks.org/packages/rust/tls-evidence/) | `cargo add pqblocks-tls-evidence@0.1.0` | `pqblocks_tls_evidence` |

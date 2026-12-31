@@ -15,7 +15,7 @@ Standardized benchmarking harness, instance loaders, and metric evaluators for q
 - **Command line:** `pqblocks-qubo-bench`
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/qubo-bench/ · repository https://github.com/PQBlocks/qubo-benchmark-harness
+- **Docs:** https://docs.pqblocks.org/packages/qubo-bench/ · repository https://github.com/PQBlocks/qubo-benchmark-harness
 
 ## Quickstart (executed against the package)
 

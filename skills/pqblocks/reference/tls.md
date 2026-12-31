@@ -13,7 +13,7 @@ Part of the **PQBlocks** post-quantum cryptography suite. Maintained by **Govind
 - **Command line:** `pqblocks-tlsfuzz`
 - **Native dependency:** none
 - **Status:** 0.2.0 Quickstart passed, Python >=3.10
-- **Docs:** https://pqblocks.github.io/packages/tls/ · repository https://github.com/PQBlocks/tls-hybrid-fuzzer
+- **Docs:** https://docs.pqblocks.org/packages/tls/ · repository https://github.com/PQBlocks/tls-hybrid-fuzzer
 
 ## Quickstart (executed against the package)
 

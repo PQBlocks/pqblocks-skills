@@ -12,7 +12,7 @@ ML-KEM (FIPS 203) PKCS#10 Certificate Signing Request (CSR) generator with RFC 9
 - **Command line:** library only
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/csr-pop/ · repository https://github.com/PQBlocks/mlkem-csr-pop
+- **Docs:** https://docs.pqblocks.org/packages/csr-pop/ · repository https://github.com/PQBlocks/mlkem-csr-pop
 
 ## Quickstart (executed against the package)
 

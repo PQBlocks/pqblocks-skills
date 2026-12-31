@@ -13,7 +13,7 @@ Part of the **PQBlocks** post-quantum suite. Maintained by **Govind Dubey** and 
 - **Command line:** `pqblocks-hybrid-cert-validate`
 - **Native dependency:** liboqs (Open Quantum Safe)
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/hybrid-cert-validator/ · repository https://github.com/PQBlocks/hybrid-cert-validator
+- **Docs:** https://docs.pqblocks.org/packages/hybrid-cert-validator/ · repository https://github.com/PQBlocks/hybrid-cert-validator
 
 ## Quickstart (executed against the package)
 

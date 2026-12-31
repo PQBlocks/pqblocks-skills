@@ -13,7 +13,7 @@ Policy-as-code engine for evaluating cryptographic posture, post-quantum complia
 - **Command line:** `pqblocks-policy`
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/policy/ · repository https://github.com/PQBlocks/crypto-policy-engine
+- **Docs:** https://docs.pqblocks.org/packages/policy/ · repository https://github.com/PQBlocks/crypto-policy-engine
 
 ## Quickstart (executed against the package)
 

@@ -15,7 +15,7 @@ Digital Annealer-style parallel-trial heuristic solver for Ising and QUBO optimi
 - **Command line:** library only
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/digital-anneal/ · repository https://github.com/PQBlocks/digital-annealing
+- **Docs:** https://docs.pqblocks.org/packages/digital-anneal/ · repository https://github.com/PQBlocks/digital-annealing
 
 ## Quickstart (executed against the package)
 

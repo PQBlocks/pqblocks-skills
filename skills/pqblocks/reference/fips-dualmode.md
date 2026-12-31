@@ -12,7 +12,7 @@ A unified dual-mode cryptographic abstraction providing seamless switching betwe
 - **Command line:** library only
 - **Native dependency:** liboqs (Open Quantum Safe)
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/fips-dualmode/ · repository https://github.com/PQBlocks/fips-dualmode
+- **Docs:** https://docs.pqblocks.org/packages/fips-dualmode/ · repository https://github.com/PQBlocks/fips-dualmode
 
 ## Quickstart (executed against the package)
 

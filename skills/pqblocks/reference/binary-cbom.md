@@ -13,7 +13,7 @@ Binary Deadline Cryptographic Bill of Materials (CBOM) SDK
 - **Command line:** `pqblocks-binary-cbom`
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.10
-- **Docs:** https://pqblocks.github.io/packages/binary-cbom/ · repository https://github.com/PQBlocks/binary-deadline-cbom
+- **Docs:** https://docs.pqblocks.org/packages/binary-cbom/ · repository https://github.com/PQBlocks/binary-deadline-cbom
 
 ## Quickstart (executed against the package)
 

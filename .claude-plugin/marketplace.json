@@ -1,0 +1,12 @@
+{
+  "name": "pqblocks-tools",
+  "owner": { "name": "PQBlocks" },
+  "metadata": { "description": "PQBlocks open-source guides for cryptography and quantum-inspired optimization." },
+  "plugins": [
+    {
+      "name": "pqblocks",
+      "source": "./",
+      "description": "Package selection and usage guides for post-quantum cryptography and quantum-inspired optimization in Python, JavaScript and Rust."
+    }
+  ]
+}

@@ -15,7 +15,7 @@ Classical Simulated Annealing heuristic solver for Ising spin-glass and QUBO opt
 - **Command line:** `pqblocks-anneal-sa`
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/anneal-sa/ · repository https://github.com/PQBlocks/simulated-annealing
+- **Docs:** https://docs.pqblocks.org/packages/anneal-sa/ · repository https://github.com/PQBlocks/simulated-annealing
 
 ## Quickstart (executed against the package)
 

@@ -5,4 +5,5 @@
 - [SKILL.md](https://github.com/PQBlocks/pqblocks-skills/blob/main/skills/pqblocks/SKILL.md): Claude skill
 - [pqblocks.mdc](https://github.com/PQBlocks/pqblocks-skills/blob/main/.cursor/rules/pqblocks.mdc): Cursor rule
 - [AGENTS.md](https://github.com/PQBlocks/pqblocks-skills/blob/main/AGENTS.md): template for any agent
-- [Full package catalog for agents](https://pqblocks.github.io/llms-full.txt)
+- [Registry names, versions and guides](https://docs.pqblocks.org/packages.json)
+- [Full package catalog for agents](https://docs.pqblocks.org/llms-full.txt)

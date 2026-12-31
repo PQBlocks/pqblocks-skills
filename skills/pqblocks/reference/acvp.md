@@ -14,7 +14,7 @@ Standards implemented: NIST ACVP, FIPS 203 (ML-KEM), FIPS 204 (ML-DSA). SLH-DSA 
 - **Command line:** `pqblocks-acvp`
 - **Native dependency:** liboqs (Open Quantum Safe)
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/acvp/ · repository https://github.com/PQBlocks/acvp-conformance
+- **Docs:** https://docs.pqblocks.org/packages/acvp/ · repository https://github.com/PQBlocks/acvp-conformance
 
 ## Quickstart (executed against the package)
 

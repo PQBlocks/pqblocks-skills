@@ -15,7 +15,7 @@ How it works: it parses the code with Python's `ast` module (the code is never e
 - **Command line:** `pqblocks-lint`
 - **Native dependency:** liboqs (Open Quantum Safe)
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/lint/ · repository https://github.com/PQBlocks/pqc-lint
+- **Docs:** https://docs.pqblocks.org/packages/lint/ · repository https://github.com/PQBlocks/pqc-lint
 
 ## Quickstart (executed against the package)
 

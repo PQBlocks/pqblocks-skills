@@ -15,7 +15,7 @@ Simulated Quantum Annealing (Path-Integral Monte Carlo via Suzuki-Trotter decomp
 - **Command line:** library only
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/anneal-sqa/ · repository https://github.com/PQBlocks/simulated-quantum-annealing
+- **Docs:** https://docs.pqblocks.org/packages/anneal-sqa/ · repository https://github.com/PQBlocks/simulated-quantum-annealing
 
 ## Quickstart (executed against the package)
 

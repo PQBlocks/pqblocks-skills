@@ -12,7 +12,7 @@ High-throughput JSON Web Encryption (JWE) cryptographic policy auditor enforcing
 - **Command line:** library only
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/jwe-audit/ · repository https://github.com/PQBlocks/jwe-policy-auditor
+- **Docs:** https://docs.pqblocks.org/packages/jwe-audit/ · repository https://github.com/PQBlocks/jwe-policy-auditor
 
 ## Quickstart (executed against the package)
 

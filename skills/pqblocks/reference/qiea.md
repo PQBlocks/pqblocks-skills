@@ -15,7 +15,7 @@ Quantum-Inspired Evolutionary Algorithm (QIEA) with Q-bit representations and qu
 - **Command line:** library only
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/qiea/ · repository https://github.com/PQBlocks/quantum-inspired-evolutionary
+- **Docs:** https://docs.pqblocks.org/packages/qiea/ · repository https://github.com/PQBlocks/quantum-inspired-evolutionary
 
 ## Quickstart (executed against the package)
 

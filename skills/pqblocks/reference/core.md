@@ -14,7 +14,7 @@ Standards implemented: NIST FIPS 203 (ML-KEM), NIST FIPS 204 (ML-DSA), RFC 7748 
 - **Command line:** library only
 - **Native dependency:** liboqs (Open Quantum Safe)
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/core/ · repository https://github.com/PQBlocks/hybrid-sdk
+- **Docs:** https://docs.pqblocks.org/packages/core/ · repository https://github.com/PQBlocks/hybrid-sdk
 
 ## Quickstart (executed against the package)
 

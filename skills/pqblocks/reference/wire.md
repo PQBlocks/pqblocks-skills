@@ -14,7 +14,7 @@ A small, length-prefixed binary frame (`PQCWF1`) that carries an ML-KEM cipherte
 - **Command line:** library only
 - **Native dependency:** liboqs (Open Quantum Safe)
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/wire/ · repository https://github.com/PQBlocks/pqc-wireformat
+- **Docs:** https://docs.pqblocks.org/packages/wire/ · repository https://github.com/PQBlocks/pqc-wireformat
 
 ## Quickstart (executed against the package)
 

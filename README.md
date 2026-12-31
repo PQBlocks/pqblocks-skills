@@ -30,6 +30,17 @@ Agents guess API names when they have nothing better. These files give them the 
 | [`AGENTS.md`](AGENTS.md) | Copilot, Codex, Gemini, Aider, any agent | Rules and task table to drop into a project root |
 | [`llms.txt`](llms.txt) | Agents that read the web | Index of these files and the full catalog |
 
+## Install with Claude Code
+
+Run these commands in Claude Code to add the PQBlocks community marketplace and install its skill.
+
+```text
+/plugin marketplace add PQBlocks/pqblocks-skills
+/plugin install pqblocks@pqblocks-tools
+```
+
+Try asking which Rust crate reads a DER SubjectPublicKeyInfo and which one reports a negotiated TLS group. Check the [crate guides](https://docs.pqblocks.org/packages/#pkg-rust) against your lockfile. The Python and npm references include quickstarts. Rust entries link to their own versioned API documentation through the guides.
+
 ## Usage
 
 | Agent | Install |

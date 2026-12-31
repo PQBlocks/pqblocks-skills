@@ -15,7 +15,7 @@ Quantum-inspired instance-adaptive simulated annealing with statistics-driven sc
 - **Command line:** library only
 - **Native dependency:** none
 - **Status:** 0.1.0 Quickstart passed, Python >=3.11
-- **Docs:** https://pqblocks.github.io/packages/anneal-schedule/ · repository https://github.com/PQBlocks/annealing-schedule
+- **Docs:** https://docs.pqblocks.org/packages/anneal-schedule/ · repository https://github.com/PQBlocks/annealing-schedule
 
 ## Quickstart (executed against the package)
 
